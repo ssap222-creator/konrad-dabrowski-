@@ -26,11 +26,13 @@ I used my private, AI-assisted support tool to check two reported CSV errors and
 | pptxtoimages | A command failed after installation. After a local correction, three slides with Polish text, shapes and colour converted in order on all three Windows runs. The reporter’s Linux Mint environment remains unverified. | [Troubleshooting reply](https://github.com/brkcvlk/pptxtoimages/issues/2#issuecomment-7865587933) |
 | Docker on Linux | I compared DNS lookups on an Ubuntu host and in a container using the reported Docker Engine version. Both succeeded. I documented the environmental differences and the limits of that result. | [Comparison report](https://github.com/docker/desktop-linux/issues/307#issuecomment-7530574616) |
 
-## Volunteer website testing
+## EVEC volunteer work in website testing and design
 
 At the EVEC Volunteers Academy, I tested the Volunteer.org.gr homepage and five articles on a phone and laptop. I documented confusing registration routes, language changes and inconsistent age guidance in a report with six screenshots. I revised the scope after feedback from the coordinator. The Academy approved two separate submissions covering the first days of onboarding and use of its social media screen on a phone.
 
-I also contributed Canva article cover proposals, an Instagram concept and a recommendation on homepage photography. These were design submissions for review.
+**Would a first-time visitor know what the volunteer actually does?** On the Volunteer Voices section of the homepage, one photo gave no clue about the activity. I suggested showing the work itself in an agreed photo without identifiable faces. EVEC approved the recommendation on 27 December 2026.
+
+EVEC also selected my cover *Kindness is in your hands* for the article *Small Acts of Kindness: Real Ways to Help in Greece* and approved my social post *A chat with a neighbour. Give an hour.* for publication. I directed and reviewed the Canva layouts with AI assistance, checked image credits and used a real photograph for the cover and public-domain museum artwork for the post.
 
 ## Independent projects and lab work
 
