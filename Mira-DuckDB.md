@@ -4,6 +4,8 @@
 
 I directed an AI-assisted investigation of [DuckDB issue #30630](https://github.com/duckdb/duckdb/issues/30630). The original report described a filter that could disagree with the values on screen. My question for a support team was simple. Would our usual count check notice?
 
+[My technical reply and reproduction steps](https://github.com/duckdb/duckdb/issues/30630#issuecomment-8115707729) · [LinkedIn summary](https://www.linkedin.com/feed/update/urn:li:share:7542867747798458368/)
+
 ## A case that passes the count check
 
 Imagine a report that should return the second record from each of two files. Row numbering starts at zero. Each file has two rows. A folder key and the row index share the name `file_row_number`.
@@ -20,7 +22,7 @@ One valid record was missing. One unexpected record took its place. A check on t
 
 ## What I checked
 
-I used my private QA tool, Mira, to compare records against synthetic data on Windows with DuckDB 2.0.1 and Python 3.12.9. Six Parquet files across three separate layouts contained 6,159 rows in total. The largest layout used three files with two row groups each. All inputs were unchanged by the queries.
+I used my private QA tool to compare records against synthetic data on Windows with DuckDB 2.0.1 and Python 3.12.9. Six Parquet files across three separate layouts contained 6,159 rows in total. The largest layout used three files with two row groups each. All inputs were unchanged by the queries.
 
 | Configuration | Matching comparisons | Incorrect results with the expected count |
 | --- | ---: | ---: |
