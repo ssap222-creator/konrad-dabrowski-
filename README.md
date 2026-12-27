@@ -4,6 +4,14 @@
 
 I test the steps a user takes, record where they fail and check whether a proposed change preserves the result the user needs. I work in English and Polish. My background includes seven years in technical print production and supervision, where I investigated mechanical faults and print defects while the line was running.
 
+## Mira in practice
+
+[**What happens when the price changes but the column count stays the same?**](Mira-CSV.md)
+
+I used my private, AI-assisted support tool to check two reported CSV errors and four additional test cases. The checks detected both errors. All 24 expected fields matched in each output format. The case study shows the original examples, the results and the limits of the test.
+
+**For users, employers and support teams.** [What recurring problem should I test next?](https://github.com/ssap222-creator/konrad-dabrowski-/issues/1) Please describe the expected result using an invented example. Leave out personal information, internal details, files and credentials.
+
 ## Selected public work
 
 | Project | What I checked | Evidence |
