@@ -6,6 +6,10 @@ I test the steps a user takes, record where they fail and check whether a propos
 
 ## Mira in practice
 
+[**Two rows expected. Two returned. One was wrong.**](Mira-DuckDB.md)
+
+In a local DuckDB investigation, three filters returned the expected number of rows but selected incorrect records. Separating the row index from the folder key preserved the expected results across 63 checks with synthetic data.
+
 [**What happens when the price changes but the column count stays the same?**](Mira-CSV.md)
 
 I used my private, AI-assisted support tool to check two reported CSV errors and four additional test cases. The checks detected both errors. All 24 expected fields matched in each output format. The case study shows the original examples, the results and the limits of the test.
