@@ -1,4 +1,38 @@
-# Selected work | Konrad Dabrowski
+# Konrad Dabrowski
 
-- **Kubernetes website:** Compared links on the published site and in a pull request preview. Reported four stale blog links that worked in the preview. [Public review](https://github.com/kubernetes/website/pull/59254#pullrequestreview-6299359648). AI assistance disclosed.
-- **Prometheus documentation:** Submitted a local Docker/TLS example with an HTTPS readiness check and tests for hostname mismatch and plaintext HTTP. [Open pull request](https://github.com/prometheus/docs/pull/3223). Codex assistance disclosed.
+**Application support, manual QA and data quality**
+
+I test the steps a user takes, record where they fail and check whether a proposed change preserves the result the user needs. I work in English and Polish. My background includes seven years in technical print production and supervision, where I investigated mechanical faults and print defects while the line was running.
+
+## Selected public work
+
+| Project | What I checked | Evidence |
+| --- | --- | --- |
+| LlamaIndex | Eight valid JSON and JSONL samples included Polish, Chinese and an invisible character inside a value. The original core reader accepted two directly and all eight after conversion to separate UTF-8 copies. Two malformed samples still failed. The checks isolated the reader methods. | [Encoding workaround and test scope](https://github.com/run-llama/llama_index/issues/24879#issuecomment-7927773132) |
+| Kubernetes website | In another contributor’s deployment preview, four previously broken blog links and four documentation links reached the intended headings. Separately, I reported three course links returning 404 and verified two replacements. | [Preview review](https://github.com/kubernetes/website/pull/59254#pullrequestreview-6299359648) and [training page report](https://github.com/kubernetes/website/issues/62000#issuecomment-7927929589) |
+| Prometheus | I submitted a Docker example for the TLS guide. In an Ubuntu lab, the HTTPS readiness check returned 200, the client rejected a hostname mismatch and plain HTTP returned 400. | [Pull request #3223](https://github.com/prometheus/docs/pull/3223) and [test results](https://github.com/prometheus/docs/issues/2290#issuecomment-7619354129) |
+| pptxtoimages | A command failed after installation. After a local correction, three slides with Polish text, shapes and colour converted in order on all three Windows runs. The reporter’s Linux Mint environment remains unverified. | [Troubleshooting reply](https://github.com/brkcvlk/pptxtoimages/issues/2#issuecomment-7865587933) |
+| Docker on Linux | I compared DNS lookups on an Ubuntu host and in a container using the reported Docker Engine version. Both succeeded. I documented the environmental differences and the limits of that result. | [Comparison report](https://github.com/docker/desktop-linux/issues/307#issuecomment-7530574616) |
+
+## Volunteer website testing
+
+At the EVEC Volunteers Academy, I tested the Volunteer.org.gr homepage and five articles on a phone and laptop. I documented confusing registration routes, language changes and inconsistent age guidance in a report with six screenshots. I revised the scope after feedback from the coordinator. The Academy approved two separate submissions covering the first days of onboarding and use of its social media screen on a phone.
+
+I also contributed Canva article cover proposals, an Instagram concept and a recommendation on homepage photography. These were design submissions for review.
+
+## Independent projects and lab work
+
+- **Data integrity.** In local tests of [DuckDB CSV handling](https://github.com/duckdb/duckdb/issues/30572), one reading mode returned no rows for ten files with Windows line endings. Strict SQL reads preserved the expected values across all 20 files. [Separate quoting checks](https://github.com/duckdb/duckdb/issues/30573) and a [pandas JSON exercise](https://github.com/pandas-dev/pandas/issues/73219) showed how row counts can stay correct even when values change.
+- **Ray Data.** Local tests of a [proposed change](https://github.com/ray-project/ray/pull/69031) matched expected data in 12 of 12 Parquet reads, up from 5 of 12. Worker logs still contained failures on both versions. I recorded runtime stability as unresolved.
+- **Mira and support tools.** I directed the development of tools for tracking cases, recording test evidence and preparing handovers. A pilot grouped 34 training and pilot records into 27 cases. I practised pausing, resuming and escalating a simulated outage.
+- **Cloud and Linux.** I restored SSH access from Windows to an Ubuntu lab and confirmed the remote account. Read-only Google Cloud checks distinguished a billing requirement from a disabled API in two similarly named projects.
+- **Integration and security.** I tested a corrected sample purchase order through JSON conversion and a local API. In a separate simulated phishing case, I documented what the email and sign-in records established and what still needed checking.
+- **Monitoring and recovery.** Personal projects include checking for gaps in time-series data, comparing forecasts with recorded results and verifying encrypted backup copies. Market exercises use simulated transactions.
+
+## My role
+
+I set priorities, define what a successful result should look like and review findings. I use AI, including ChatGPT and Codex, for research, implementation, automated tests and editing. I carry out hands-on checks such as the mobile website review and guided SSH retest. The linked contributions describe my role in each case.
+
+## Training
+
+[Google Cybersecurity Professional Certificate](https://www.coursera.org/verify/professional-cert/E3UBLKRCQW7L) and [Programming for Everybody, University of Michigan](https://www.coursera.org/verify/2UC31A3BMWPM).
