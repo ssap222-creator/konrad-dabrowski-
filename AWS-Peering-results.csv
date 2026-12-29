@@ -1,0 +1,49 @@
+Order,Partner allowed,Expected connections,Original connections,Proposed connections,Proposed outside account by connection
+ARLW,yes,A R,A,A R,A/outside R/outside
+ARWL,yes,A R,A,A R,A/outside R/outside
+ALRW,yes,A R,A,A R,A/outside R/outside
+ALWR,yes,A R,A,A R,A/outside R/outside
+AWRL,yes,A R,A,A R,A/outside R/outside
+AWLR,yes,A R,A,A R,A/outside R/outside
+RALW,yes,R A,R,R A,R/outside A/outside
+RAWL,yes,R A,R,R A,R/outside A/outside
+RLAW,yes,R A,R,R A,R/outside A/outside
+RLWA,yes,R A,R,R A,R/outside A/outside
+RWAL,yes,R A,R,R A,R/outside A/outside
+RWLA,yes,R A,R,R A,R/outside A/outside
+LARW,yes,A R,none,A R,A/outside R/outside
+LAWR,yes,A R,none,A R,A/outside R/outside
+LRAW,yes,R A,none,R A,R/outside A/outside
+LRWA,yes,R A,none,R A,R/outside A/outside
+LWAR,yes,A R,none,A R,A/outside R/outside
+LWRA,yes,R A,none,R A,R/outside A/outside
+WARL,yes,A R,none,A R,A/outside R/outside
+WALR,yes,A R,none,A R,A/outside R/outside
+WRAL,yes,R A,none,R A,R/outside A/outside
+WRLA,yes,R A,none,R A,R/outside A/outside
+WLAR,yes,A R,none,A R,A/outside R/outside
+WLRA,yes,R A,none,R A,R/outside A/outside
+ARLW,no,A R W,A,A R W,A/outside R/outside W/partner
+ARWL,no,A R W,A,A R W,A/outside R/outside W/partner
+ALRW,no,A R W,A,A R W,A/outside R/outside W/partner
+ALWR,no,A W R,A,A W R,A/outside W/partner R/outside
+AWRL,no,A W R,A,A W R,A/outside W/partner R/outside
+AWLR,no,A W R,A,A W R,A/outside W/partner R/outside
+RALW,no,R A W,R,R A W,R/outside A/outside W/partner
+RAWL,no,R A W,R,R A W,R/outside A/outside W/partner
+RLAW,no,R A W,R,R A W,R/outside A/outside W/partner
+RLWA,no,R W A,R,R W A,R/outside W/partner A/outside
+RWAL,no,R W A,R,R W A,R/outside W/partner A/outside
+RWLA,no,R W A,R,R W A,R/outside W/partner A/outside
+LARW,no,A R W,none,A R W,A/outside R/outside W/partner
+LAWR,no,A W R,none,A W R,A/outside W/partner R/outside
+LRAW,no,R A W,none,R A W,R/outside A/outside W/partner
+LRWA,no,R W A,none,R W A,R/outside W/partner A/outside
+LWAR,no,W A R,none,W A R,W/partner A/outside R/outside
+LWRA,no,W R A,none,W R A,W/partner R/outside A/outside
+WARL,no,W A R,W,W A R,W/partner A/outside R/outside
+WALR,no,W A R,W,W A R,W/partner A/outside R/outside
+WRAL,no,W R A,W,W R A,W/partner R/outside A/outside
+WRLA,no,W R A,W,W R A,W/partner R/outside A/outside
+WLAR,no,W A R,W,W A R,W/partner A/outside R/outside
+WLRA,no,W R A,W,W R A,W/partner R/outside A/outside
