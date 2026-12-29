@@ -1,8 +1,8 @@
-# Mira field test — when three columns hide a changed price
+# KD BulletTrace field test — when three columns hide a changed price
 
 **Konrad Dabrowski · 27 December 2026 · Application support and data quality**
 
-A CSV file had three columns before import and three afterwards. The price still changed. I used Mira, my private support and QA tool, to test how to catch the change and preserve the original values.
+A CSV file had three columns before import and three afterwards. The price still changed. I used KD BulletTrace, my private support and QA tool, to test how to catch the change and preserve the original values.
 
 [Public bug report](https://github.com/DICOMPUTE/Open/issues/4206) · [My technical reply](https://github.com/DICOMPUTE/Open/issues/4206#issuecomment-8115111437) · [Suggest a practical test](https://github.com/ssap222-creator/konrad-dabrowski-/issues/1)
 
@@ -15,9 +15,9 @@ The first two examples and the incorrect outputs come from the public report. Th
 | Decimal comma | `Stuhl;1200,50;Berlin` | `Stuhl;1200, 50;Berlin` | An extra space changes the price field. The row still has three columns. |
 | Quoted values | `"Smith, John",Paris,"1,200"` | `Smith, John, Paris, 1,200` | The three original fields now look like five. |
 
-## What Mira showed on screen
+## What KD BulletTrace showed on screen
 
-The first file allowed two plausible interpretations. Mira paused for a separator choice. With the semicolon confirmed, the middle field remained `1200,50`. In the second file, the name and amount each stayed in a single field.
+The first file allowed two plausible interpretations. KD BulletTrace paused for a separator choice. With the semicolon confirmed, the middle field remained `1200,50`. In the second file, the name and amount each stayed in a single field.
 
 | Input | First field | Second field | Third field |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ If you have only the flattened second line, ask for the original. Guessing where
 
 ## Test record
 
-I tested the two files in Mira’s on-screen file picker and ran the full six-file set locally. The four additional files used made-up data. A separate read of the saved text and JSON copies checked every value against the expected records.
+I tested the two files in the KD BulletTrace on-screen file picker and ran the full six-file set locally. The four additional files used made-up data. A separate read of the saved text and JSON copies checked every value against the expected records.
 
 | Sample | Records | Fields checked | Result in both copies |
 | --- | ---: | ---: | --- |
