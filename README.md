@@ -6,6 +6,10 @@ I test the steps a user takes, record where they fail and check whether a propos
 
 ## KD BulletTrace in practice
 
+[**When the order of AWS resources changes a security report**](AWS-Order-QA.md)
+
+I tested three proposed changes with KD BulletTrace and assistance from Mira (OpenAI Codex). Two Checkov checks passed a task when an encrypted volume came first and a later volume lacked transit encryption. In Cloud Custodian, changing the order of four VPC connections changed which ones appeared in the report. The proposed versions matched all 85 volume scenarios in each format and all 48 peering batches. The case study links to my three public QA comments and the synthetic results.
+
 [**When a cloud logging check passes for the wrong reason**](Cloud-Logging-QA.md)
 
 I directed independent testing of two proposed Prowler changes for Google Cloud and Azure Key Vault. The original checks matched 15 of 24 synthetic cases. The proposed versions matched all 24. In one case the result stayed at PASS, but the report finally named the active log sink. I used KD BulletTrace for verification, with assistance from Mira (OpenAI Codex).
