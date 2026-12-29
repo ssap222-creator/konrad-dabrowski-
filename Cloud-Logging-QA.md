@@ -20,7 +20,7 @@ I directed an offline comparison of two proposed Prowler changes using **KD Bull
 
 **Regression test to keep.** With both sinks active, check that the direct project sink is selected. Disable it in the fixture while keeping the organization sink active and covering child projects. The status should stay at `PASS` and the resource ID should switch to the organization sink. Both input orders gave this result on the proposed version.
 
-[Original check at 2bd8d53b](https://github.com/prowler-cloud/prowler/blob/2bd8d53b5812b16e6dd3c085fd68883c0db2cac6/prowler/providers/gcp/services/logging/logging_sink_created/logging_sink_created.py) · [Proposed check at 3514bb68](https://github.com/GTosetti/prowler/blob/3514bb685c9ce2ca8c48d3e16463e762943897c4/prowler/providers/gcp/services/logging/logging_sink_created/logging_sink_created.py)
+[My test results on Prowler #13604](https://github.com/prowler-cloud/prowler/pull/13604#issuecomment-8170136118) · [Original check at 2bd8d53b](https://github.com/prowler-cloud/prowler/blob/2bd8d53b5812b16e6dd3c085fd68883c0db2cac6/prowler/providers/gcp/services/logging/logging_sink_created/logging_sink_created.py) · [Proposed check at 3514bb68](https://github.com/GTosetti/prowler/blob/3514bb685c9ce2ca8c48d3e16463e762943897c4/prowler/providers/gcp/services/logging/logging_sink_created/logging_sink_created.py)
 
 ## Azure — does an enabled audit group count on its own?
 
@@ -30,7 +30,7 @@ The original check incorrectly failed five of twelve vaults. These included a va
 
 **Regression test to keep.** Give one vault two diagnostic settings. Disable `AuditEvent` in one and enable a single qualifying group in the other. Test each group separately and reverse the order of the settings. All four combinations failed before the change and passed afterwards.
 
-[Original check at f4517399](https://github.com/prowler-cloud/prowler/blob/f45173997b8331e6cba3deac78bc2e1043b9281d/prowler/providers/azure/services/keyvault/keyvault_logging_enabled/keyvault_logging_enabled.py) · [Proposed check at 1555967d](https://github.com/davletd/prowler/blob/1555967dc94b2f61edbada8049a3e4d9aebb7c7c/prowler/providers/azure/services/keyvault/keyvault_logging_enabled/keyvault_logging_enabled.py)
+[My test results on Prowler #13079](https://github.com/prowler-cloud/prowler/pull/13079#issuecomment-8170150264) · [Original check at f4517399](https://github.com/prowler-cloud/prowler/blob/f45173997b8331e6cba3deac78bc2e1043b9281d/prowler/providers/azure/services/keyvault/keyvault_logging_enabled/keyvault_logging_enabled.py) · [Proposed check at 1555967d](https://github.com/davletd/prowler/blob/1555967dc94b2f61edbada8049a3e4d9aebb7c7c/prowler/providers/azure/services/keyvault/keyvault_logging_enabled/keyvault_logging_enabled.py)
 
 ## Scope and attribution
 
