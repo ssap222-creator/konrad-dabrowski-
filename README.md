@@ -4,7 +4,11 @@
 
 I test the steps a user takes, record where they fail and check whether a proposed change preserves the result the user needs. I work in English and Polish. My background includes seven years in technical print production and supervision, where I investigated mechanical faults and print defects while the line was running.
 
-## Mira in practice
+## KD BulletTrace in practice
+
+[**When a cloud logging check passes for the wrong reason**](Cloud-Logging-QA.md)
+
+I directed independent testing of two proposed Prowler changes for Google Cloud and Azure Key Vault. The original checks matched 15 of 24 synthetic cases. The proposed versions matched all 24. In one case the result stayed at PASS, but the report finally named the active log sink. I used KD BulletTrace for verification, with assistance from Mira (OpenAI Codex).
 
 [**Two rows expected. Two returned. One was wrong.**](Mira-DuckDB.md)
 
@@ -12,7 +16,7 @@ In a local DuckDB investigation, three filters returned the expected number of r
 
 [**What happens when the price changes but the column count stays the same?**](Mira-CSV.md)
 
-I used my private, AI-assisted support tool to check two reported CSV errors and four additional test cases. The checks detected both errors. All 24 expected fields matched in each output format. The case study shows the original examples, the results and the limits of the test.
+I used KD BulletTrace to check two reported CSV errors and four additional test cases. The checks detected both errors. All 24 expected fields matched in each output format. The case study shows the original examples, the results and the limits of the test.
 
 **For users, employers and support teams.** [What recurring problem should I test next?](https://github.com/ssap222-creator/konrad-dabrowski-/issues/1) Please describe the expected result using an invented example. Leave out personal information, internal details, files and credentials.
 
@@ -38,7 +42,7 @@ EVEC also selected my cover *Kindness is in your hands* for the article *Small A
 ## Independent projects and lab work
 
 - **Data integrity.** In local tests of [DuckDB CSV handling](https://github.com/duckdb/duckdb/issues/30572), one reading mode returned no rows for ten files with Windows line endings. Strict SQL reads preserved the expected values across all 20 files. [Separate quoting checks](https://github.com/duckdb/duckdb/issues/30573) and a [pandas JSON exercise](https://github.com/pandas-dev/pandas/issues/73219) showed how row counts can stay correct even when values change.
-- **Mira and support tools.** I directed the development of tools for tracking cases, recording test evidence and preparing handovers. A pilot grouped 34 training and pilot records into 27 cases. I practised pausing, resuming and escalating a simulated outage.
+- **KD BulletTrace and support tools.** I directed the development of tools for tracking cases, recording test evidence and preparing handovers. A pilot grouped 34 training and pilot records into 27 cases. I practised pausing, resuming and escalating a simulated outage.
 - **Cloud and Linux.** I restored SSH access from Windows to an Ubuntu lab and confirmed the remote account. Read-only Google Cloud checks distinguished a billing requirement from a disabled API in two similarly named projects.
 - **Integration and security.** I tested a corrected sample purchase order through JSON conversion and a local API. In a separate simulated phishing case, I documented what the email and sign-in records established and what still needed checking.
 - **Monitoring and recovery.** Personal projects include checking for gaps in time-series data, comparing forecasts with recorded results and verifying encrypted backup copies. Market exercises use simulated transactions.
