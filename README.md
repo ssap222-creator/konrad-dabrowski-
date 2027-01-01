@@ -6,6 +6,10 @@ I test the steps a user takes, record where they fail and check whether a propos
 
 ## KD BulletTrace in practice
 
+[**Six rows in, six rows out. Which records changed?**](QA-Rescans-and-Data-Integrity.md)
+
+Two tickets traded labels. Every total still matched. In a bilingual CSV exercise, all 12 altered exports were flagged and all four valid controls passed. I also documented [how two distinct IDs collapsed in Ray](https://github.com/ray-project/ray/pull/68775#issuecomment-8293805062), [what remained after the first Checkov correction](https://github.com/bridgecrewio/checkov/issues/8071#issuecomment-8293778485) and a DuckDB filter that selected the wrong rows. I directed these synthetic tests with AI assistance.
+
 [**When the order of AWS resources changes a security report**](AWS-Order-QA.md)
 
 I tested three proposed changes with KD BulletTrace and assistance from Mira (OpenAI Codex). Two Checkov checks passed a task when an encrypted volume came first and a later volume lacked transit encryption. In Cloud Custodian, changing the order of four VPC connections changed which ones appeared in the report. The proposed versions matched all 85 volume scenarios in each format and all 48 peering batches. The case study links to my three public QA comments and the synthetic results.
